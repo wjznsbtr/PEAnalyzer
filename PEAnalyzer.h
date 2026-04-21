@@ -24,7 +24,6 @@ public slots:
     Ui::PEAnalyzerClass ui;
 
     DWORD RvaToFoa(DWORD rva);
-    bool isValidAddr(void* ptr, size_t checkSize);
 
     QFile m_file;
     uchar* m_mapBase = nullptr;
